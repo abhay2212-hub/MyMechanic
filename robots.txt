@@ -1,0 +1,33 @@
+User-agent: *
+Allow: /
+Allow: /index.html
+Allow: /about.html
+Allow: /services.html
+Allow: /gallery.html
+Allow: /aston-martin-car-repair-service-in-bangalore.html
+Allow: /audi-car-repair-service-in-bangalore.html
+Allow: /bentley-car-repair-service-in-bangalore.html
+Allow: /bmw-car-repair-service-in-bangalore.html
+Allow: /ferrari-car-repair-service-in-bangalore.html
+Allow: /ford-mustang-car-repair-service-in-bangalore.html
+Allow: /jaguar-car-repair-service-in-bangalore.html
+Allow: /lamborghini-car-repair-service-in-bangalore.html
+Allow: /land-rover-range-rover-car-repair-service-in-bangalore.html
+Allow: /maserati-car-repair-service-in-bangalore.html
+Allow: /mclaren-car-repair-service-in-bangalore.html
+Allow: /mercedes-benz-car-repair-service-in-bangalore.html
+Allow: /mini-car-repair-service-in-bangalore.html
+Allow: /porsche-car-repair-service-in-bangalore.html
+Allow: /rolls-royce-car-repair-service-in-bangalore.html
+Allow: /volvo-car-repair-service-in-bangalore.html
+Allow: /things-to-keep-in-mind-when-buying-a-used-luxury-car.html
+Allow: /reasons-for-buying-used-luxury-car-over-new-economy-car.html
+Allow: /why-routine-car-service-is-mportant-for-luxury-cars.html
+Allow: /how-to-maintain-old-luxury-cars.html
+Allow: /is-it-worth-buying-a-luxury-car-in-india.html
+
+
+User-agent: Googlebot
+Allow: /
+
+Sitemap: https://www.marqueone.in/sitemap.xml

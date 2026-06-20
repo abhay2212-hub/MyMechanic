@@ -1,0 +1,33 @@
+﻿<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="refresh" content="0; url=index.html">
+  <title>My Mechanic - Car Repair & Body shop</title>
+  <script>window.location.replace("index.html");</script>
+   <link rel="stylesheet" href="css/preloader.css" type="text/css" />
+</head>
+<body>
+   <!-- Preloader Overlay -->
+   <div id="preloader">
+      <div class="spinner">
+         <div></div>
+         <div></div>
+         <div></div>
+         <div></div>
+         <div></div>
+         <div></div>
+      </div>
+   </div>
+   <script>
+      window.addEventListener('load', function() {
+         var preloader = document.getElementById('preloader');
+         if (preloader) {
+            preloader.classList.add('fade-out');
+            setTimeout(function() {
+               preloader.remove();
+            }, 600);
+         }
+      });
+   </script></body>
+</html>
